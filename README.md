@@ -14,6 +14,7 @@ I develop Python and JAX software for quantum-device dynamics and scalable
 computational experiments. My engineering experience includes pytest, Git,
 CI pipelines on the JSC cluster (JUBE).
 
+[GitHub Website](https://franz3105.github.io/)
 [GitHub](https://github.com/franz3105) ·
 [LinkedIn](https://www.linkedin.com/in/francesco-preti/) ·
 [ORCID](https://orcid.org/0000-0003-3819-3445) ·
